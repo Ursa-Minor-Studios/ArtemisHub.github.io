@@ -1,5 +1,17 @@
 # Changelog
 
+## December 11, 2026 [v1.6.1]
+Updated the website to reflect recent updates to the Artemis Program and Artemis III. Pretty soon, I'm going to do some UI work on this website.
+
+### Added
+- Artemis blog #4
+
+### Changed
+- Updated the update banner
+- Updated countdown timer to reflect Artemis III's time until rollout
+
+---
+
 ## October 30, 2026 [v1.6.0]
 
 This is probably going to be the final large update for now, my focus is going to change to maintaining the website rather than adding new content. Created a launch schedule page and connected an actual domain to this website rather than the ".github.io" domain.
