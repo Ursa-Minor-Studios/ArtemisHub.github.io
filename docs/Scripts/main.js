@@ -1,5 +1,5 @@
 // Gets time for target date
-const targetTime = new Date("May, 1, 2027, 18:00:00").getTime();
+const targetTime = new Date("December, 28, 2026, 00:00:00").getTime();
 
 // Updates every 1000 milliseconds (1s)
 const countdownInterval = setInterval(() => {

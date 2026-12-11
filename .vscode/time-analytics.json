@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "project": {
+    "totalFocusTime": 77000,
+    "totalActiveTime": 2686
+  },
+  "files": {
+    "docs/index.html": {
+      "pending": 2686,
+      "focus": 26025
+    }
+  }
+}
