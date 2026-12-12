@@ -100,6 +100,7 @@ ul.timeline li {
   flex-direction: column;
   height: 50dvh;
   justify-content: space-evenly;
+  margin-top: 5%;
   width: 100%;
 }
 
@@ -580,19 +581,19 @@ ul.status::marker {
   display: flex;
   flex-direction: column;
   padding: 1%;
-  transform: translateX(25%);
-  width: fit-content;
+  margin: 0% 0% 0% 5%;
+  min-width: fit-content;
 }
 
 #CountdownContainer h2 {
   text-align: center;
-  font-size: 2em;
+  font-size: 1.75em;
   color: var(--primaryTextColor);
   font-family: "GC Protage", serif;
 }
 
 #CountdownContainer p {
-  font-size: 1.5em;
+  font-size: 1.25em;
 }
 
 /* Styles each section */
@@ -619,7 +620,7 @@ ul.status::marker {
 #Seconds,
 p {
   color: var(--primaryTextColor);
-  font-size: 2em;
+  font-size: 1.25em;
   font-family: "GC Protage", sans-serif;
   padding: 1%;
 }
@@ -914,7 +915,7 @@ p {
     top: 0;
     position: sticky;
     background-color: var(--primaryUIColor);
-    width: 80dvw;
+    width: 89dvw;
   }
 
   #CountdownContainer h2 {

@@ -22,6 +22,10 @@ class VideoThumbnail extends HTMLElement {
          white-space: nowrap !important;
          font-size: var(--pFontSize);
        }
+
+       .card {
+         padding:10px;
+       }
        
        /* Styles the card iframes */
        .card iframe,
