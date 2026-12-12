@@ -5,7 +5,7 @@
   --h2FontSize: 2em;
   --h3FontSize: 1.5em;
   --pFontSize: 0.75em;
-  --primaryBgColor: #222;
+  --primaryBgColor: #111;
   --primaryTextColor: #f1f1f1;
   --primaryUIColor: #111;
 }
@@ -24,7 +24,7 @@
 
 /* Styles the body */
 body {
-  background-color: #222;
+  background-color: var(--primaryBgColor);
   max-width: 100dvw !important;
 }
 
@@ -575,6 +575,7 @@ ul.status::marker {
 /* Styles the countdown title */
 #CountdownContainer {
   background-color: #111;
+  border: 1px groove wheat;
   border-radius: 5px;
   display: flex;
   flex-direction: column;
@@ -631,7 +632,7 @@ p {
     --h2FontSize: 1.5em;
     --h3FontSize: 0.5em;
     --pFontSize: 0.5em;
-    --primaryBgColor: #222;
+    --primaryBgColor: #111;
     --primaryTextColor: #f1f1f1;
   }
 
@@ -709,30 +710,6 @@ p {
 
   .blog {
     width: 95%;
-  }
-
-  .card h3 {
-    color: var(--primaryTextColor);
-    text-align: center;
-    font-family: var(--primaryFont), serif;
-    font-size: var(--h3FontSize);
-    padding: 1%;
-  }
-
-  .card iframe,
-  img {
-    zoom: 0.5;
-    border-radius: 10px;
-  }
-
-  .card p {
-    color: var(--primaryTextColor);
-    font-family: var(--primaryFont), sans-serif;
-    text-overflow: ellipsis;
-    overflow: hidden;
-    max-width: 270px;
-    white-space: nowrap !important;
-    font-size: var(--pFontSize);
   }
 
   .carousel {
