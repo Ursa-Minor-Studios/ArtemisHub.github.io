@@ -1,5 +1,28 @@
 # Changelog
 
+## December 20, 2026 [v1.6.2]
+Updated website to reflect recent updates to Orion
+
+### Added
+* Blog #5: Northrop Grumman Develops Kick Stage for Artemis
+
+### Changed
+* Updated countdown timer to reflect recent update
+
+***
+
+## December 11, 2026 [v1.6.1]
+Updated the website to reflect recent updates to the Artemis Program and Artemis III. Pretty soon, I'm going to do some UI work on this website.
+
+### Added
+- Artemis blog #4
+
+### Changed
+- Updated the update banner
+- Updated countdown timer to reflect Artemis III's time until rollout
+
+---
+
 ## October 30, 2026 [v1.6.0]
 
 This is probably going to be the final large update for now, my focus is going to change to maintaining the website rather than adding new content. Created a launch schedule page and connected an actual domain to this website rather than the ".github.io" domain.
@@ -54,7 +77,7 @@ This is probably going to be the final large update for now, my focus is going t
 
 ---
 
-## October 11, 2025 [v1.4.0]
+## October 11, 2026 [v1.4.0]
 
 I originally planned **v1.3.0** to be the last major update to this site since I'm only developing it for the Stardance challenge (Still planned on maintaining it though), but the challenge is extended to October 31, so might as well add new content until then!
 

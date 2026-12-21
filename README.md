@@ -1,8 +1,8 @@
 # Artemis Hub
-![Static Badge](https://img.shields.io/badge/Version%20-%201.4.0%20-%20green)
-![Static Badge](https://img.shields.io/badge/Status%20-Released-%20green)
+![Static Badge](https://img.shields.io/badge/Version%20-%201.6.1%20-%20green)
+![Static Badge](https://img.shields.io/badge/Status%20-Active-%20green)
 ![Static Badge](https://img.shields.io/badge/Languages-%20HTML,%20CSS,%20JavaScript-%20orange)
-![Static Badge](https://img.shields.io/badge/July%204%2C%202026%20--%20-%20blue)
+![Static Badge](https://img.shields.io/badge/July%204%2C%202026%20--present%20-%20blue)
 
 HTML, CSS, and JS website for space enthustists who want centralized information on the Artemis Program.
 <br>
@@ -29,6 +29,7 @@ https://github.com/user-attachments/assets/0cc67c83-c25b-404d-90e2-3a1dcdb8753f
   <li>Status Updates</li>
   <li>Moon Base Hub</li>
   <li>Artemis Missions Timeline Showcase</li>
+  <li>Block Posts</li>
 </ul>
 
 <h2>Extended Description</h2>
