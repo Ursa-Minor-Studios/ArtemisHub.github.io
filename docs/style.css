@@ -65,6 +65,12 @@ h2 {
   text-align: center;
 }
 
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
 p {
   font-size: var(--pFontSize);
   font-family: "GC Protage", sans-serif;
@@ -208,6 +214,12 @@ ul.timeline li {
   margin: 2%;
 }
 
+.dropdown {
+  display: flex;
+  flex-direction: column;
+  background-color: transparent;
+}
+
 .launchCard {
   display: flex;
   flex-direction: row;
@@ -243,10 +255,13 @@ ul.timeline li {
 }
 
 .navBar {
-  background-color: #333;
+  background-color: #af1515a2;
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  margin-top: 1%;
   position: fixed;
   top: 0;
-  width: 100%;
+  width: 90%;
   z-index: 999;
 }
 
@@ -254,7 +269,7 @@ ul.timeline li {
   align-items: center;
   display: flex;
   flex-direction: row;
-  height: fit-content;
+  height: 50px;
   justify-content: space-evenly;
   padding: 1%;
   position: sticky;
@@ -268,7 +283,7 @@ ul.timeline li {
 }
 
 .navBar ul li:hover {
-  background-color: #222;
+  border: 1px solid white;
   border-radius: 5px;
   cursor: pointer;
 }
