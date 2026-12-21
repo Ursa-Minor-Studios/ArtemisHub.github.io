@@ -3,12 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Artemis Hub provides updates on the Artemis Program" />
     <title>Artemis Hub</title>
     <link rel="stylesheet" href="style.css" />
-    <link rel="icon" type="image/x-icon" href="Images/ArtemisBanner.jpg" />
     <link
       rel="preload"
       href="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=v2%3A2PACX-1vQwdn-Bt68W4CV1RuC2aKkDG7Lzjl12CbLHAm43nu0qHfC-yEOnZzkSJxLzlWTnv2rcGYdfzC_FNEYM&font=Default&lang=en&initial_zoom=2&width=100%25&height=650"
@@ -35,61 +31,103 @@
         </ul>
       </div>
     </header>
+    <p>Hi!</p>
     <main>
       <div class="banner">
-        <div class="carousel">
-          <featured-banner
-            background="/docs/Images/ArtemisIIICover.webp"
-            heading="Artemis II"
-            link="#"></featured-banner>
-
-          <div id="CountdownContainer">
-            <h2>Artemis III Rollout</h2>
-            <div id="Countdown">
-              <p id="Years"></p>
-              <p id="Months"></p>
-              <p id="Days"></p>
-              <p id="Hours"></p>
-              <p id="Minutes"></p>
-              <p id="Seconds"></p>
-            </div>
-            <p id="LaunchStatus">
-              December 11, 2026 | Artemis III rollout updates, NASA signs
-              agreement with Italy
-            </p>
+        <div id="CountdownContainer">
+          <h2>Artemis III Rollout</h2>
+          <div id="Countdown">
+            <p id="Years"></p>
+            <p id="Months"></p>
+            <p id="Days"></p>
+            <p id="Hours"></p>
+            <p id="Minutes"></p>
+            <p id="Seconds"></p>
           </div>
           <p id="LaunchStatus">
             December 20, 2026 | Northrop Grumman Developes Extra Kick Stage
           </p>
         </div>
       </div>
-      <section id="Section">
-        <h2>What is Artemis?</h2>
-        <div class="carousel">
-          <video-thumbnail
-            source="https://www.youtube.com/embed/_T8cn2J13-4?si=ZuvvUehMoUHxhkzr"
-            title="How We Are Going To The Moon"
-            description="NASA explains how we plan to return humans to the moon"></video-thumbnail>
+      <!--Upcoming Livestreams section-->
 
-          <video-thumbnail
-            source="https://www.youtube.com/embed/MLgYJh6OFbY?si=vON3Ihi78jMC5dPl"
-            title="What is The Space Launch System?"
-            description="NASA gives a brief overview of the rocket returning us to the moon"></video-thumbnail>
+      <section id="Section">
+        <h2>Upcoming Livestreams</h2>
+
+        <div class="carousel">
+          <div class="card">
+            <h3>Artemis Acceleration</h3>
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/pAKqJxuxDgk?si=86UtbigBJXg8-4Iq"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+            <p>
+              NASA will provide an update on Artemis III and how they plan on
+              accelerating the Artemis Program
+            </p>
+          </div>
         </div>
       </section>
-      <!--Upcoming Livestreams section-->
+
       <section id="Section">
         <h2>Launches</h2>
         <div class="carousel">
-          <video-thumbnail
-            source="https://www.youtube.com/embed/CMLD0Lp0JBg?si=Zk68PyoSvxEiBTrK"
-            title="Artemis I Official Livestream"
-            description="NASA livestream covering the Artemis I launch"></video-thumbnail>
+          <div class="card">
+            <h3>Artemis I Official Livestream</h3>
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/CMLD0Lp0JBg?si=Zk68PyoSvxEiBTrK"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+            <p>NASA livestream covering Artemis I's launch</p>
+          </div>
 
-          <video-thumbnail
-            source="https://www.youtube.com/embed/Tf_UjBMIzNo?si=NMg5Cv6Vn_psbAPc"
-            title="Artemis II launches to the moon"
-            description="NASA livestream covering the Artemis II launch"></video-thumbnail>
+          <div class="card">
+            <h3>Artemis II Official Livestream</h3>
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/Tf_UjBMIzNo?si=vKbQtlsExBimdHyJ"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen></iframe>
+            <p>NASA livestream covering Artemis II's launch</p>
+          </div>
         </div>
       </section>
 
@@ -158,7 +196,5 @@
       </section>
     </main>
     <script src="./Scripts/main.js"></script>
-    <script src="components/videoThumbnail.js"></script>
-    <script src="components/featuredBanner.js"></script>
   </body>
 </html>
