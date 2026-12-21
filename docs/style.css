@@ -5,7 +5,7 @@
   --h2FontSize: 2em;
   --h3FontSize: 1.5em;
   --pFontSize: 0.75em;
-  --primaryBgColor: #111;
+  --primaryBgColor: #222;
   --primaryTextColor: #f1f1f1;
   --primaryUIColor: #111;
 }
@@ -24,7 +24,7 @@
 
 /* Styles the body */
 body {
-  background-color: var(--primaryBgColor);
+  background-color: #222;
   max-width: 100dvw !important;
 }
 
@@ -100,7 +100,6 @@ ul.timeline li {
   flex-direction: column;
   height: 50dvh;
   justify-content: space-evenly;
-  margin-top: 5%;
   width: 100%;
 }
 
@@ -576,24 +575,23 @@ ul.status::marker {
 /* Styles the countdown title */
 #CountdownContainer {
   background-color: #111;
-  border: 1px groove wheat;
   border-radius: 5px;
   display: flex;
   flex-direction: column;
   padding: 1%;
-  margin: 0% 0% 0% 5%;
-  min-width: fit-content;
+  transform: translateX(25%);
+  width: fit-content;
 }
 
 #CountdownContainer h2 {
   text-align: center;
-  font-size: 1.75em;
+  font-size: 2em;
   color: var(--primaryTextColor);
   font-family: "GC Protage", serif;
 }
 
 #CountdownContainer p {
-  font-size: 1.25em;
+  font-size: 1.5em;
 }
 
 /* Styles each section */
@@ -620,7 +618,7 @@ ul.status::marker {
 #Seconds,
 p {
   color: var(--primaryTextColor);
-  font-size: 1.25em;
+  font-size: 2em;
   font-family: "GC Protage", sans-serif;
   padding: 1%;
 }
@@ -633,7 +631,7 @@ p {
     --h2FontSize: 1.5em;
     --h3FontSize: 0.5em;
     --pFontSize: 0.5em;
-    --primaryBgColor: #111;
+    --primaryBgColor: #222;
     --primaryTextColor: #f1f1f1;
   }
 
@@ -711,6 +709,30 @@ p {
 
   .blog {
     width: 95%;
+  }
+
+  .card h3 {
+    color: var(--primaryTextColor);
+    text-align: center;
+    font-family: var(--primaryFont), serif;
+    font-size: var(--h3FontSize);
+    padding: 1%;
+  }
+
+  .card iframe,
+  img {
+    zoom: 0.5;
+    border-radius: 10px;
+  }
+
+  .card p {
+    color: var(--primaryTextColor);
+    font-family: var(--primaryFont), sans-serif;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    max-width: 270px;
+    white-space: nowrap !important;
+    font-size: var(--pFontSize);
   }
 
   .carousel {
@@ -915,7 +937,7 @@ p {
     top: 0;
     position: sticky;
     background-color: var(--primaryUIColor);
-    width: 89dvw;
+    width: 80dvw;
   }
 
   #CountdownContainer h2 {
