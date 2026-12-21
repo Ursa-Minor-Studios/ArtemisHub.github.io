@@ -1,5 +1,16 @@
 # Changelog
 
+## December 20, 2026 [v1.6.2]
+Updated website to reflect recent updates to Orion
+
+### Added
+* Blog #5: Northrop Grumman Develops Kick Stage for Artemis
+
+### Changed
+* Updated countdown timer to reflect recent update
+
+***
+
 ## December 11, 2026 [v1.6.1]
 Updated the website to reflect recent updates to the Artemis Program and Artemis III. Pretty soon, I'm going to do some UI work on this website.
 
