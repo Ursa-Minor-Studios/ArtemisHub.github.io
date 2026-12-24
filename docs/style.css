@@ -214,10 +214,8 @@ ul.timeline li {
   margin: 2%;
 }
 
-.dropdown {
-  display: flex;
-  flex-direction: column;
-  background-color: transparent;
+.closeBtn {
+  display: none;
 }
 
 .launchCard {
@@ -252,55 +250,6 @@ ul.timeline li {
   font-size: 1em;
   padding: 1%;
   text-align: left;
-}
-
-.navBar {
-  background-color: #af1515a2;
-  backdrop-filter: blur(10px);
-  border-radius: 10px;
-  margin-top: 1%;
-  position: fixed;
-  top: 0;
-  width: 90%;
-  z-index: 999;
-}
-
-.navBar ul {
-  align-items: center;
-  display: flex;
-  flex-direction: row;
-  height: 50px;
-  justify-content: space-evenly;
-  padding: 1%;
-  position: sticky;
-  max-width: 100%;
-  z-index: 999;
-}
-
-.navBar ul li {
-  list-style-type: none;
-  padding: 1%;
-}
-
-.navBar ul li:hover {
-  border: 1px solid white;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-.navBar ul li a {
-  color: var(--primaryTextColor);
-  text-decoration: none;
-}
-
-.navBar ul p {
-  font-size: 1em;
-  font-weight: bold;
-}
-
-.navBar ul p a {
-  color: var(--primaryTextColor);
-  text-decoration: none;
 }
 
 .collapsable details {
@@ -365,6 +314,19 @@ img {
   scrollbar-width: thin;
   background-color: transparent;
   padding-bottom: 1%;
+}
+
+.dropdown {
+  backdrop-filter: blur(5px);
+  background-color: rgba(212, 14, 14, 0.904);
+  border-radius: 5px;
+  display: none;
+  flex-direction: column;
+  left: 0;
+  position: absolute;
+  top: 100%;
+  transform: translateY(1px);
+  width: max-content;
 }
 
 .hubContainer {
@@ -435,6 +397,32 @@ p {
 .missionOverviewContent p {
   font-size: var(--pFontSize);
   font-family: "GC Protage", sans-serif;
+}
+
+.navBar {
+  backdrop-filter: blur(5px);
+  background-color: rgba(212, 14, 14, 0.74);
+  border-radius: 10px;
+  position: fixed;
+  top: 0;
+  transform: translateY(10px);
+  width: 90%;
+  z-index: 999;
+}
+
+div.navBar ul li {
+  float: left;
+  list-style-type: none;
+  padding: 20px;
+  position: relative;
+}
+
+div.navBar ul li:hover .dropdown {
+  display: flex;
+}
+
+.navBar ul li a {
+  color: var(--primaryTextColor);
 }
 
 .rightContent {
@@ -546,10 +534,6 @@ p {
 
 .statusBanner h1 {
   color: var(--primaryTextColor);
-}
-
-ul.status::marker {
-  color: green;
 }
 
 /* Styles the trajectory container */
@@ -731,6 +715,11 @@ p {
   .carousel {
     width: 100%;
   }
+
+  .closeBtn {
+    display: block;
+    padding: 10px;
+  }
   .hubBubble {
     width: 100%;
     height: auto;
@@ -830,23 +819,17 @@ p {
   }
 
   .navBar {
-    display: flex;
-    justify-content: start;
-    align-items: center;
-    width: 100%;
-    height: 5dvh;
+    height: 100%;
+    right: 0;
+    width: 35%;
   }
 
-  .navBar ul {
-    width: 90%;
-  }
-
-  .navBar ul li {
-    font-size: 0.75em;
-  }
-
-  .navBar ul p {
-    font-size: 0.75em;
+  .dropdown {
+    background-color: transparent;
+    backdrop-filter: unset;
+    display: none;
+    float: none;
+    position: relative;
   }
 
   .row {
