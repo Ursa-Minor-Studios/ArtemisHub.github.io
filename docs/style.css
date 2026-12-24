@@ -347,6 +347,22 @@ img {
   width: 60%;
 }
 
+.menuBtn {
+  display: none;
+  margin: 10px;
+  position: fixed;
+  right: 0;
+}
+
+.menuBtn div {
+  background-color: white;
+  height: 4px;
+  margin: 6px 0;
+  position: relative;
+  right: 0;
+  width: 30px;
+}
+
 .missionOverview {
   display: flex;
   flex-direction: row;
@@ -776,6 +792,10 @@ p {
     font-size: 0.5em;
   }
 
+  .menuBtn {
+    display: block;
+  }
+
   .missionOverview {
     display: flex;
     flex-direction: column;
@@ -819,9 +839,14 @@ p {
   }
 
   .navBar {
+    display: none;
     height: 100%;
     right: 0;
     width: 35%;
+  }
+
+  .navBar li {
+    font-size: 1em;
   }
 
   .dropdown {
@@ -830,6 +855,10 @@ p {
     display: none;
     float: none;
     position: relative;
+  }
+
+  .dropdown li {
+    font-size: 0.75em;
   }
 
   .row {

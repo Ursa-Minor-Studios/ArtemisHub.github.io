@@ -1,3 +1,6 @@
+var Hamburger = document.getElementsByClassName("menuBtn");
+var navbar = document.getElementsByClassName("navBar")[0];
+
 // Gets time for target date
 const targetTime = new Date("December, 28, 2026, 00:00:00").getTime();
 
@@ -42,6 +45,14 @@ const countdownInterval = setInterval(() => {
     document.getElementById("Seconds").innerHTML = null;
   }
 }, 1000);
+
+function openNavBar() {
+  navbar.style.display = "block";
+}
+
+function closeNavBar() {
+  navbar.style.display = "none";
+}
 
 // API practice
 async function ArtemisIIData() {
